@@ -1,0 +1,19 @@
+---
+title: "basics"
+output: html_document
+date: "2026-05-20"
+---
+
+```{r setup, include=FALSE}
+#using renv so package installs are not needed here
+#run renv::restore() if collaborating on this project
+#load libraries
+library(reticulate)
+library(tidyverse)
+
+knitr::opts_chunk$set(echo = TRUE)
+```
+```{r python block}
+source_python("simple_script.py")
+```
+
